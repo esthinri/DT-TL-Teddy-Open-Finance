@@ -8,6 +8,12 @@
     },
     {
       "path": "./apps/back-end"
+    },
+    {
+      "path": "./apps/front-end-e2e"
+    },
+    {
+      "path": "./apps/front-end"
     }
   ]
 }
